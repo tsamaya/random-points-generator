@@ -13,7 +13,7 @@ importers:
         version: 7.4.0
       '@turf/helpers':
         specifier: ^7.2.0
-        version: 7.4.0
+        version: 7.5.1
       '@turf/points-within-polygon':
         specifier: ^7.2.0
         version: 7.4.0
@@ -731,6 +731,9 @@ packages:
 
   '@turf/helpers@7.4.0':
     resolution: {integrity: sha512-7PAwLZqOdRzTI5g9bHvUwlloAXPDH/mlajtryk0tw4ZwGMtmXsAyF4QundsAMfy4u48Fyd3AUqMXY0SMxqJGWg==}
+
+  '@turf/helpers@7.5.1':
+    resolution: {integrity: sha512-tPEbYTnpOqiu+jjjawSX5h36E4GDtXh+Ip2e/OeAf9PDnBt058nB2f2jl5hjEqNSQPU/GmL4asFXWZOx2FD9AA==}
 
   '@turf/invariant@7.4.0':
     resolution: {integrity: sha512-OAsc3qdNx+tRqzWmMNFMnVlWWACIqnYqIejZKvb2oKkKPYJJrURPXZ6OdrGD58ljJMolLoqwIZGSx3VndaEjxg==}
@@ -2316,6 +2319,11 @@ snapshots:
       tslib: 2.8.1
 
   '@turf/helpers@7.4.0':
+    dependencies:
+      '@types/geojson': 7946.0.16
+      tslib: 2.8.1
+
+  '@turf/helpers@7.5.1':
     dependencies:
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
