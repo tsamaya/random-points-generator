@@ -19,7 +19,7 @@ importers:
         version: 7.4.0
       '@turf/random':
         specifier: ^7.2.0
-        version: 7.4.0
+        version: 7.5.1
       '@turf/unkink-polygon':
         specifier: ^7.2.0
         version: 7.4.0
@@ -732,6 +732,9 @@ packages:
   '@turf/helpers@7.4.0':
     resolution: {integrity: sha512-7PAwLZqOdRzTI5g9bHvUwlloAXPDH/mlajtryk0tw4ZwGMtmXsAyF4QundsAMfy4u48Fyd3AUqMXY0SMxqJGWg==}
 
+  '@turf/helpers@7.5.1':
+    resolution: {integrity: sha512-tPEbYTnpOqiu+jjjawSX5h36E4GDtXh+Ip2e/OeAf9PDnBt058nB2f2jl5hjEqNSQPU/GmL4asFXWZOx2FD9AA==}
+
   '@turf/invariant@7.4.0':
     resolution: {integrity: sha512-OAsc3qdNx+tRqzWmMNFMnVlWWACIqnYqIejZKvb2oKkKPYJJrURPXZ6OdrGD58ljJMolLoqwIZGSx3VndaEjxg==}
 
@@ -741,8 +744,8 @@ packages:
   '@turf/points-within-polygon@7.4.0':
     resolution: {integrity: sha512-8TtUvUeM7USPD11rEPPR/C+aADov1G8wxmgP8ExE2KUDCg4X6cnYTxpWgOHe3uijpv4QRHGhiz12xNmB4ysyyA==}
 
-  '@turf/random@7.4.0':
-    resolution: {integrity: sha512-ttoPPPQppLYww3ZSeOSlbZlaH4Ki4Mxrdu7wMuDWNrINEhrkr/PuqWyIDISTpILsSARqT0Zzfjwdp0ptkUyakw==}
+  '@turf/random@7.5.1':
+    resolution: {integrity: sha512-sa48HXFlvLbEI9HmWj7MQ/9pCVQBtbKscvDBe+xpt65NptLqRQ8dB7htCST8k2xAOSFUH/T3RY0KHXS86Sr27w==}
 
   '@turf/unkink-polygon@7.4.0':
     resolution: {integrity: sha512-GAQdiRmfR3Q64LoOqorr2Ec9eKoaVssSE1Rq34ZVTGmf2H49vjOPTXfTBp9ZVva4apVUkNLPPv3r4VaUHmABog==}
@@ -2320,6 +2323,11 @@ snapshots:
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
+  '@turf/helpers@7.5.1':
+    dependencies:
+      '@types/geojson': 7946.0.16
+      tslib: 2.8.1
+
   '@turf/invariant@7.4.0':
     dependencies:
       '@turf/helpers': 7.4.0
@@ -2340,9 +2348,9 @@ snapshots:
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/random@7.4.0':
+  '@turf/random@7.5.1':
     dependencies:
-      '@turf/helpers': 7.4.0
+      '@turf/helpers': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
