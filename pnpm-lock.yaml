@@ -22,7 +22,7 @@ importers:
         version: 7.5.1
       '@turf/unkink-polygon':
         specifier: ^7.2.0
-        version: 7.4.0
+        version: 7.5.1
       '@types/geojson':
         specifier: ^7946.0.16
         version: 7946.0.16
@@ -720,14 +720,11 @@ packages:
   '@swc/helpers@0.5.24':
     resolution: {integrity: sha512-6tcXo4kA8HgGO7AVmawB57RYi/piBPYVHVcO6dXjX+SZw8GoHmi262sp4v2Ha2kNP9Cx84qei27yT+fjS1lxgg==}
 
-  '@turf/area@7.4.0':
-    resolution: {integrity: sha512-B7q5f6QwKIxxbl4/L59lAYA+FF7h2hv6st96PuKue0TGCYGSxAG/lV8LHSPUSOuOrLywN4jytJcKK3vOFBs7Nw==}
+  '@turf/area@7.5.1':
+    resolution: {integrity: sha512-T5fJSnEIJ3MZCf92ffse6SKi1wR2rmIeep4VMLhQ5J8JNxsZ/AyQwDve3LbEUPQQbShbG9Mk7TOGE1+BEVR85Q==}
 
   '@turf/bbox@7.4.0':
     resolution: {integrity: sha512-yOX9lALc2GmjYUIE99+nRj7eZA7eDtx7Ixu/hrgIo+YqHvL1reaPVTC9rQWMHMm0pH0/WHjzk8uOpAHjptrudQ==}
-
-  '@turf/boolean-point-in-polygon@7.4.0':
-    resolution: {integrity: sha512-GQrHc6WSDHhf32GB/b9AGyOeC05AQ3nGN7ooWTrlCYefKn7X9/2wG9BNexF47AuyDq5jPdOvITVR26BLFWV+mA==}
 
   '@turf/boolean-point-in-polygon@7.5.1':
     resolution: {integrity: sha512-CNyNDgYHaBoLNZN4huhQl0dGrRAoN1bKFsBIQFkVPmsvYNtFbGMITqhCad2iinu2MPGrANhYWMA1qUWi7+WEUA==}
@@ -737,9 +734,6 @@ packages:
 
   '@turf/helpers@7.5.1':
     resolution: {integrity: sha512-tPEbYTnpOqiu+jjjawSX5h36E4GDtXh+Ip2e/OeAf9PDnBt058nB2f2jl5hjEqNSQPU/GmL4asFXWZOx2FD9AA==}
-
-  '@turf/invariant@7.4.0':
-    resolution: {integrity: sha512-OAsc3qdNx+tRqzWmMNFMnVlWWACIqnYqIejZKvb2oKkKPYJJrURPXZ6OdrGD58ljJMolLoqwIZGSx3VndaEjxg==}
 
   '@turf/invariant@7.5.1':
     resolution: {integrity: sha512-hN4biSEKqBKLWBY8SvhfXRlP6SK5U8mqpP6L5OxyOaPKcVQPVBduguZTOCW+3w4XHtE3XZDNJJ6rNEEsz7ox+Q==}
@@ -756,8 +750,8 @@ packages:
   '@turf/random@7.5.1':
     resolution: {integrity: sha512-sa48HXFlvLbEI9HmWj7MQ/9pCVQBtbKscvDBe+xpt65NptLqRQ8dB7htCST8k2xAOSFUH/T3RY0KHXS86Sr27w==}
 
-  '@turf/unkink-polygon@7.4.0':
-    resolution: {integrity: sha512-GAQdiRmfR3Q64LoOqorr2Ec9eKoaVssSE1Rq34ZVTGmf2H49vjOPTXfTBp9ZVva4apVUkNLPPv3r4VaUHmABog==}
+  '@turf/unkink-polygon@7.5.1':
+    resolution: {integrity: sha512-IOpnuO/WCQPRSm2SSAPRf35TbvsEUmL0/odjTOYMGlBerTMSm+Q9RpqqE2SHbGiZv8fnTi+8TZBCUUazftw/Eg==}
 
   '@tybys/wasm-util@0.10.3':
     resolution: {integrity: sha512-F3fo1MYrRJYL3zER0OUOmkutjr1Vp23m7OsSgp7nq4SP6OqX6C/56XFIPAl5bt3zaBRjmW7SGz3u/6LwFpYcOg==}
@@ -2249,10 +2243,10 @@ snapshots:
 
   '@swc/helpers@0.5.24': {}
 
-  '@turf/area@7.4.0':
+  '@turf/area@7.5.1':
     dependencies:
-      '@turf/helpers': 7.4.0
-      '@turf/meta': 7.4.0
+      '@turf/helpers': 7.5.1
+      '@turf/meta': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
@@ -2261,14 +2255,6 @@ snapshots:
       '@turf/helpers': 7.4.0
       '@turf/meta': 7.4.0
       '@types/geojson': 7946.0.16
-      tslib: 2.8.1
-
-  '@turf/boolean-point-in-polygon@7.4.0':
-    dependencies:
-      '@turf/helpers': 7.4.0
-      '@turf/invariant': 7.4.0
-      '@types/geojson': 7946.0.16
-      point-in-polygon-hao: 1.2.4
       tslib: 2.8.1
 
   '@turf/boolean-point-in-polygon@7.5.1':
@@ -2286,12 +2272,6 @@ snapshots:
 
   '@turf/helpers@7.5.1':
     dependencies:
-      '@types/geojson': 7946.0.16
-      tslib: 2.8.1
-
-  '@turf/invariant@7.4.0':
-    dependencies:
-      '@turf/helpers': 7.4.0
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
@@ -2327,12 +2307,12 @@ snapshots:
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/unkink-polygon@7.4.0':
+  '@turf/unkink-polygon@7.5.1':
     dependencies:
-      '@turf/area': 7.4.0
-      '@turf/boolean-point-in-polygon': 7.4.0
-      '@turf/helpers': 7.4.0
-      '@turf/meta': 7.4.0
+      '@turf/area': 7.5.1
+      '@turf/boolean-point-in-polygon': 7.5.1
+      '@turf/helpers': 7.5.1
+      '@turf/meta': 7.5.1
       '@types/geojson': 7946.0.16
       rbush: 3.0.1
       tslib: 2.8.1
